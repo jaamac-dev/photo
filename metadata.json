@@ -1,0 +1,6 @@
+{
+  "name": "PHOTO LINK",
+  "description": "Event photography management and personal gallery link sharing system for photographers and guests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
